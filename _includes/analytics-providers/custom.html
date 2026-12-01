@@ -1,3 +1,20 @@
 <!-- start custom analytics snippet -->
-
+<!-- GoatCounter: cookieless page-view counts (dashboard: https://juanbgon.goatcounter.com) -->
+<script data-goatcounter="https://juanbgon.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+<!-- PDFs open outside the page, so count clicks on CV, paper and SSRN/DOI links as events -->
+<script>
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a');
+    if (!a || !window.goatcounter || !window.goatcounter.count) return;
+    var href = a.getAttribute('href') || '';
+    if (/\.pdf($|\?)|ssrn\.com|doi\.org/i.test(href)) {
+      window.goatcounter.count({
+        path:  href.replace(/^https?:\/\/(www\.)?/, ''),
+        title: a.textContent.trim() || href,
+        event: true
+      });
+    }
+  });
+</script>
 <!-- end custom analytics snippet -->
