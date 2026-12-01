@@ -58,20 +58,20 @@ I am a PhD student in Economics at the **University of Southern California**. My
 <p>Gender quotas are used to address gender disparities, but they may trigger backlash that undermines their effectiveness. In an online hiring experiment, requiring recruiters to hire a female candidate for one position leads them to penalize women in other, uncovered positions, offering lower salaries and making them twice as likely to receive no offer. No such effect arises when quotas mandate hiring men. Backlash emerges among supporters and opponents of equity policies, and renders the quota policy ineffective. Under the quota, women are evaluated jointly with quota beneficiaries, unintentionally raising the bar for the group the policy aims to promote.</p>
 </details>
 
-[Reading Minds to Win: Cognitive and Affective Skills in Children's Strategic Play](/files/tomKids.pdf)  
-<span class="muted">with <a href="https://www.antonioalfonso.org/">Antonio Alfonso</a>, <a href="https://economiaexperimental.es/">Pablo Brañas</a>, <a href="https://isabellebrocas.org/">Isabelle Brocas</a>, <a href="http://www.jdcarrillo.org/">Juan Carrillo</a>, and <a href="https://www.uloyola.es/en/research-transfer/researchers/maria-jose-vazquez-de-francisco">María José Vázquez</a></span>  
-<span class="muted">Revise and resubmit at <span class="journal">Journal of Economic Theory</span></span>
-
-<details class="abstract"><summary>Abstract</summary>
-<p>Do children use information to their own advantage? Is this ability related to emotional intelligence? To answer these questions, we conduct a large lab-in-the-field experiment with 1,662 participants from 8 to 18 years old who play a game with two-sided private information. We show that participants of all ages understand the fundamental relationship between action and private information. The ability to select payoff-enhancing strategies steadily increases with age but the capacity to recognize subtle variations in incentives triggered by changes in game structure remains elusive even for individuals at their peak cognitive capacity. Remarkably, participants of all ages who have heightened emotional intelligence exhibit a greater tendency to anticipate the behavior of others, best respond to them and, consequently, achieve higher payoffs. The paper thus reveals a strong, robust connection between affective and cognitive theory of mind in young populations. It also highlights the importance of empathic skills for decision making.</p>
-</details>
-
 [Crime and Transportation Choice in Latin America](https://ssrn.com/abstract=7132750)  
 <span class="muted">with <a href="https://sites.google.com/view/santiagodemartini/home">Santiago De Martini</a> and <a href="https://www.santiagoperezvincent.com/">Santiago Perez-Vincent</a></span>  
 <span class="muted">Under review &mdash; [IDB Working Paper 1662](https://publications.iadb.org/en/publications/english/viewer/The-Impact-of-Crime-Perception-on-Public-Transport-Demand-Evidence-from-Six-Latin-American-Capitals.pdf)</span>
 
 <details class="abstract"><summary>Abstract</summary>
 <p>Public transportation is key to reducing urban pollution and congestion, yet crime may deter its use. We study how crime affects transportation demand, price elasticity, and policy support through a pre-registered survey experiment with over 5,000 participants in six Latin American capital cities. First, we find that commuters are willing to pay over 50% of the current fare to avoid higher-crime routes, revealing the centrality of safety in modal choice. Second, crime lowers the likelihood of choosing public over private transport, and reduces price sensitivity, weakening the effectiveness of subsidies —especially among women and frequent riders. Third, higher crime perception increases support for safety investments but does not crowd out environmental goals in a budget allocation task. Together, the results show that crime imposes negative externalities by distorting transportation choices, and highlight complementarities between safety and sustainability agendas in urban policy.</p>
+</details>
+
+[Reading Minds to Win: Cognitive and Affective Skills in Children's Strategic Play](/files/tomKids.pdf)  
+<span class="muted">with <a href="https://www.antonioalfonso.org/">Antonio Alfonso</a>, <a href="https://economiaexperimental.es/">Pablo Brañas</a>, <a href="https://isabellebrocas.org/">Isabelle Brocas</a>, <a href="http://www.jdcarrillo.org/">Juan Carrillo</a>, and <a href="https://www.uloyola.es/en/research-transfer/researchers/maria-jose-vazquez-de-francisco">María José Vázquez</a></span>  
+<span class="muted">Revise and resubmit at <span class="journal">Journal of Economic Theory</span></span>
+
+<details class="abstract"><summary>Abstract</summary>
+<p>Do children use information to their own advantage? Is this ability related to emotional intelligence? To answer these questions, we conduct a large lab-in-the-field experiment with 1,662 participants from 8 to 18 years old who play a game with two-sided private information. We show that participants of all ages understand the fundamental relationship between action and private information. The ability to select payoff-enhancing strategies steadily increases with age but the capacity to recognize subtle variations in incentives triggered by changes in game structure remains elusive even for individuals at their peak cognitive capacity. Remarkably, participants of all ages who have heightened emotional intelligence exhibit a greater tendency to anticipate the behavior of others, best respond to them and, consequently, achieve higher payoffs. The paper thus reveals a strong, robust connection between affective and cognitive theory of mind in young populations. It also highlights the importance of empathic skills for decision making.</p>
 </details>
 
 
@@ -88,7 +88,11 @@ The Quotas' Paradox
 <span class="muted">with <a href="https://sites.google.com/view/amartinezmarquina/home">Alejandro Martínez-Marquina</a></span>
 
 
-## Journal Articles 
+## Publications
+
+Understanding Climate Change Beliefs in Africa  
+<span class="muted">with Alfonso Sánchez</span>  
+<span class="muted">Forthcoming in <span class="journal">Handbook on Public Opinion, Climate Change, and the Environment</span>, <em>edited by M. Hadler, S. Brechin, S. Marquart-Pyatt, and F. Traylor, Edward Elgar Publishing</em></span>
 
 [Multilevel Predictors of Climate Change Beliefs in Africa](https://doi.org/10.1371/journal.pone.0266387)  
 <span class="muted">with Alfonso Sánchez</span>  
