@@ -1,5 +1,12 @@
 <!-- start custom analytics snippet -->
 <!-- GoatCounter: cookieless page-view counts (dashboard: https://juanbgon.goatcounter.com) -->
+{% if page.url == "/404.html" %}
+<script>
+  // The 404 page's canonical URL is /404.html, which hides what was requested.
+  // Log the missing URL instead, e.g. /404/files/old-paper.pdf
+  window.goatcounter = { path: function () { return '/404' + location.pathname; } };
+</script>
+{% endif %}
 <script data-goatcounter="https://juanbgon.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 <!-- PDFs open outside the page, so count clicks on CV, paper and SSRN/DOI links as events -->
