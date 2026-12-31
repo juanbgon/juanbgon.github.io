@@ -53,6 +53,13 @@ I am a PhD student in Economics at the **University of Southern California**. My
 
 ## Working Papers
 
+[Are Cops All Bayesian? Selection Neglect in Data-Driven Policing](/files/GDNP_AllCopsAreBayesian.pdf)  
+<span class="muted">with <a href="https://sites.google.com/view/santiagodemartini/home">Santiago De Martini</a>, <a href="https://cienciassociales.uniandes.edu.co/ciencia-politica-estudios-globales/estudiantes-posgrado/ervyn-norza-cespedes/">Ervyn Norza</a>, and <a href="https://www.santiagoperezvincent.com/">Santiago Perez-Vincent</a></span>
+
+<details class="abstract"><summary>Abstract</summary>
+<p>Policing is increasingly data-driven, but crime data only captures crimes that are reported or detected. Do officers account for this selection? In an incentivized experiment, senior Colombian police officers predict crime with all the information needed to correct for it. Most do not: they treat reported crime as actual crime. This failure reflects misspecified mental models of crime data, not inability. Even when an algorithm hands these officers the correct answer, they dismiss it. Selection neglect alone generates disparities, as officers predict more crime in whichever group is more visible in the data, without prejudice or true differences in crime.</p>
+</details>
+
 [The Backlash Against Gender Quotas](https://www.ssrn.com/abstract=6539018)  
 <span class="muted">with <a href="https://sites.google.com/view/amartinezmarquina/home">Alejandro Martínez-Marquina</a></span>  
 <span class="status">Under review</span>
@@ -79,13 +86,6 @@ I am a PhD student in Economics at the **University of Southern California**. My
 
 
 ## Research In Progress
-
-[Are Cops All Bayesian? Selection Neglect in Data-Driven Policing](/files/GDNP_AllCopsAreBayesian.pdf)  
-<span class="muted">with <a href="https://sites.google.com/view/santiagodemartini/home">Santiago De Martini</a>, <a href="https://cienciassociales.uniandes.edu.co/ciencia-politica-estudios-globales/estudiantes-posgrado/ervyn-norza-cespedes/">Ervyn Norza</a>, and <a href="https://www.santiagoperezvincent.com/">Santiago Perez-Vincent</a></span>
-
-<details class="abstract"><summary>Abstract</summary>
-<p>Crime predictions guide patrol allocation, stops, and searches, but crime data is not a representative sample of crime. Because minorities are over-selected into crime records, officers who fail to adjust for data selection may form biased beliefs even absent animus. We provide experimental evidence of this mechanism in a lab-in-the-field experiment with senior police officers in Colombia. Officers neglect data selection, translating differences in crime observability into prediction bias. Neglect is a representational failure, so algorithmic advice fails to debias predictions. Selection neglect offers a cognitive foundation for statistical discrimination in policing.</p>
-</details>
 
 The Quotas' Paradox  
 <span class="muted">with <a href="https://sites.google.com/view/amartinezmarquina/home">Alejandro Martínez-Marquina</a></span>
