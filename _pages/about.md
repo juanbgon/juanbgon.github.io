@@ -40,7 +40,7 @@ redirect_from:
 
   /* --- PAPER DETAILS --- */
   /* coauthors are grey, status is in the main text colour, journal names are medium weight */
-  /* citation details (volume, editors) go in a .muted span inside .status */
+  /* citation details (volume, publisher) go in a .muted span inside .status */
   .status { font-size: 0.88em; }
   .status .muted { font-size: inherit; }
   .journal { font-weight: 500; }
@@ -95,7 +95,7 @@ The Quotas' Paradox
 
 Understanding Climate Change Beliefs in Africa  
 <span class="muted">with Alfonso Sánchez</span>  
-<span class="status">Forthcoming in <span class="journal">Handbook on Public Opinion, Climate Change, and the Environment</span><span class="muted">, edited by M. Hadler, S. Brechin, S. Marquart-Pyatt, and F. Traylor, Edward Elgar Publishing</span></span>
+<span class="status">Forthcoming in <span class="journal">Handbook on Public Opinion, Climate Change, and the Environment</span><span class="muted">, Edward Elgar Publishing</span></span>
 
 [Multilevel Predictors of Climate Change Beliefs in Africa](https://doi.org/10.1371/journal.pone.0266387)  
 <span class="muted">with Alfonso Sánchez</span>  
